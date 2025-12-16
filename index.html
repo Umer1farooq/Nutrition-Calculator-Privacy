@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Nutrition Calculator - Your privacy-focused nutrition and macro calculator app">
+    <meta name="keywords" content="nutrition calculator, privacy policy, GDPR, data protection">
+    <title>Privacy Policy - Nutrition Calculator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header .app-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .last-updated {
+            background: #e3f2fd;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 4px solid #2196F3;
+            font-weight: 600;
+            color: #1976D2;
+        }
+
+        h2 {
+            color: #2196F3;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #e3f2fd;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #1976D2;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            font-size: 1.3em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #2196F3;
+        }
+
+        .privacy-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-card .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .feature-card h4 {
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .feature-card p {
+            font-size: 0.9em;
+            opacity: 0.9;
+            text-align: center;
+        }
+
+        .do-not-list {
+            background: #ffebee;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #f44336;
+        }
+
+        .do-not-list li {
+            color: #c62828;
+            font-weight: 600;
+        }
+
+        .do-list {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #4caf50;
+        }
+
+        .do-list li {
+            color: #2e7d32;
+            font-weight: 600;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .contact-section h3 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .contact-section a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid white;
+            padding-bottom: 2px;
+        }
+
+        .footer {
+            background: #f5f5f5;
+            padding: 30px;
+            text-align: center;
+            color: #666;
+        }
+
+        .footer p {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .summary-box {
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .summary-box h3 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .summary-box ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .summary-box li::before {
+            content: "✅ ";
+            margin-right: 8px;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .content {
+                padding: 25px 20px;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            .privacy-features {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        a {
+            color: #2196F3;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .emoji {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="app-icon">🥗</div>
+            <h1>Privacy Policy</h1>
+            <p>Nutrition Calculator</p>
+        </div>
+
+        <div class="content">
+            <div class="last-updated">
+                📅 Last Updated: December 16, 2025
+            </div>
+
+            <section>
+                <h2>Introduction</h2>
+                <p>Welcome to Nutrition Calculator ("we," "our," or "us"). We are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, store, and protect your information when you use our mobile application.</p>
+            </section>
+
+            <section>
+                <h2>Information We Collect</h2>
+                
+                <h3>1. Information You Provide</h3>
+                <p>When you use Nutrition Calculator, we collect the following information:</p>
+                <ul>
+                    <li><strong>Authentication Data:</strong> Name and email address through Google Sign-In</li>
+                    <li><strong>Profile Photo:</strong> Optional profile picture from your Google account</li>
+                    <li><strong>Body Metrics:</strong> Age, height, weight, gender</li>
+                    <li><strong>Activity Information:</strong> Activity level, weight goals</li>
+                    <li><strong>Calculation History:</strong> Saved nutrition calculations and results</li>
+                </ul>
+
+                <h3>2. Automatically Collected Information</h3>
+                <ul>
+                    <li><strong>Device Information:</strong> Device model, operating system version</li>
+                    <li><strong>App Usage Data:</strong> App crashes, performance metrics (through Firebase)</li>
+                    <li><strong>Authentication Tokens:</strong> Secure tokens for maintaining your logged-in session</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>How We Use Your Information</h2>
+                <p>We use the collected information for the following purposes:</p>
+                <ol>
+                    <li><strong>Account Management:</strong> To create and manage your user account</li>
+                    <li><strong>Personalized Calculations:</strong> To calculate your personalized nutrition requirements</li>
+                    <li><strong>Data Synchronization:</strong> To associate your calculations with your account</li>
+                    <li><strong>App Improvement:</strong> To analyze app performance and fix issues</li>
+                    <li><strong>Authentication:</strong> To securely sign you in and maintain your session</li>
+                </ol>
+            </section>
+
+            <section>
+                <h2>Data Storage and Security</h2>
+                
+                <div class="privacy-features">
+                    <div class="feature-card">
+                        <div class="icon">📱</div>
+                        <h4>Local Storage</h4>
+                        <p>All nutrition data stored on your device</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">🔒</div>
+                        <h4>Encrypted</h4>
+                        <p>Data encrypted in transit and at rest</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">🌐</div>
+                        <h4>Offline First</h4>
+                        <p>Works without internet connection</p>
+                    </div>
+                </div>
+
+                <h3>Local Storage</h3>
+                <ul>
+                    <li><strong>All nutrition data</strong> (calculations, body metrics, history) is stored <strong>locally on your device</strong> using Hive database</li>
+                    <li>Your nutrition calculations <strong>never leave your device</strong> and are <strong>not uploaded to any server</strong></li>
+                    <li>Data remains on your device even without internet connection</li>
+                </ul>
+
+                <h3>Cloud Storage</h3>
+                <ul>
+                    <li><strong>Only authentication data</strong> (name, email, user ID) is stored on Firebase Authentication servers</li>
+                    <li><strong>No personal health data</strong> or nutrition calculations are stored in the cloud</li>
+                    <li>Firebase complies with industry-standard security practices</li>
+                </ul>
+
+                <h3>Security Measures</h3>
+                <ul>
+                    <li>Data encryption in transit using HTTPS/TLS</li>
+                    <li>Secure authentication using Google OAuth 2.0</li>
+                    <li>Local database encryption on your device</li>
+                    <li>No third-party data sharing</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Data Sharing and Disclosure</h2>
+                
+                <div class="do-not-list">
+                    <h3>We DO NOT:</h3>
+                    <ul>
+                        <li>❌ Sell your personal information to third parties</li>
+                        <li>❌ Share your nutrition data with advertisers</li>
+                        <li>❌ Upload your health metrics to any server</li>
+                        <li>❌ Use your data for marketing purposes</li>
+                        <li>❌ Share data with analytics companies (beyond basic Firebase Analytics)</li>
+                    </ul>
+                </div>
+
+                <div class="do-list" style="margin-top: 20px;">
+                    <h3>We MAY disclose information only if:</h3>
+                    <ul>
+                        <li>✓ Required by law or legal process</li>
+                        <li>✓ To protect our rights, property, or safety</li>
+                        <li>✓ With your explicit consent</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>Third-Party Services</h2>
+                <p>We use the following third-party services:</p>
+
+                <h3>1. Google Sign-In (Firebase Authentication)</h3>
+                <ul>
+                    <li><strong>Purpose:</strong> User authentication</li>
+                    <li><strong>Data Collected:</strong> Name, email, profile photo, user ID</li>
+                    <li><strong>Privacy Policy:</strong> <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+                </ul>
+
+                <h3>2. Firebase Core Services</h3>
+                <ul>
+                    <li><strong>Purpose:</strong> App performance monitoring, crash reporting</li>
+                    <li><strong>Data Collected:</strong> Anonymous app usage statistics, crash logs</li>
+                    <li><strong>Privacy Policy:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
+                </ul>
+
+                <h3>3. Hive Database</h3>
+                <ul>
+                    <li><strong>Purpose:</strong> Local data storage on your device</li>
+                    <li><strong>Data Collected:</strong> All stored locally, not transmitted</li>
+                    <li><strong>Privacy:</strong> Completely offline, no data transmission</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Your Data Rights</h2>
+                <p>You have the following rights regarding your data:</p>
+
+                <div class="highlight-box">
+                    <h3>1. Access</h3>
+                    <ul>
+                        <li>View all your saved nutrition calculations anytime</li>
+                        <li>Access your profile information in the app</li>
+                    </ul>
+
+                    <h3>2. Deletion</h3>
+                    <ul>
+                        <li>Delete individual calculation records</li>
+                        <li>Delete your entire account and all associated data</li>
+                        <li>Delete data by uninstalling the app</li>
+                    </ul>
+
+                    <h3>3. Portability</h3>
+                    <ul>
+                        <li>Your data is stored locally on your device</li>
+                        <li>You can manually export or backup your device data</li>
+                    </ul>
+
+                    <h3>4. Modification</h3>
+                    <ul>
+                        <li>Update your body metrics anytime</li>
+                        <li>Modify activity levels and goals as needed</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>Data Retention</h2>
+                <ul>
+                    <li><strong>Active Accounts:</strong> Data retained while you use the app</li>
+                    <li><strong>Account Deletion:</strong> All local data deleted immediately when you delete your account</li>
+                    <li><strong>Authentication Data:</strong> Removed from Firebase when you delete your account</li>
+                    <li><strong>App Uninstall:</strong> All local data automatically deleted when you uninstall the app</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Children's Privacy</h2>
+                <p>Nutrition Calculator is intended for users aged 13 and above. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us, and we will delete such information.</p>
+            </section>
+
+            <section>
+                <h2>Medical Disclaimer</h2>
+                <div class="highlight-box" style="border-left-color: #ff9800; background: #fff3e0;">
+                    <p><strong>⚠️ Important:</strong> Nutrition Calculator provides nutritional estimates for <strong>informational purposes only</strong>. This app is <strong>not a substitute for professional medical advice, diagnosis, or treatment</strong>. Always seek the advice of your physician, registered dietitian, or other qualified health provider with any questions regarding your diet, nutrition, or health conditions.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Additional Information for California Residents (CCPA)</h2>
+                <p>If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA):</p>
+                <ul>
+                    <li><strong>Right to Know:</strong> Request information about data we collect</li>
+                    <li><strong>Right to Delete:</strong> Request deletion of your personal information</li>
+                    <li><strong>Right to Opt-Out:</strong> Opt-out of data sales (Note: We do not sell personal data)</li>
+                    <li><strong>Non-Discrimination:</strong> We will not discriminate against you for exercising your rights</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Additional Information for EU Residents (GDPR)</h2>
+                <p>If you are in the European Economic Area (EEA), you have rights under the General Data Protection Regulation (GDPR):</p>
+                <ul>
+                    <li><strong>Right to Access:</strong> Obtain confirmation of data processing</li>
+                    <li><strong>Right to Rectification:</strong> Correct inaccurate personal data</li>
+                    <li><strong>Right to Erasure:</strong> Request deletion of personal data</li>
+                    <li><strong>Right to Restrict Processing:</strong> Limit how we use your data</li>
+                    <li><strong>Right to Data Portability:</strong> Receive your data in a structured format</li>
+                    <li><strong>Right to Object:</strong> Object to data processing</li>
+                    <li><strong>Right to Withdraw Consent:</strong> Withdraw consent at any time</li>
+                </ul>
+                <p><strong>Legal Basis for Processing:</strong></p>
+                <ul>
+                    <li>Consent: For collecting body metrics and calculations</li>
+                    <li>Legitimate Interest: For app functionality and security</li>
+                </ul>
+            </section>
+
+            <div class="summary-box">
+                <h3>🔒 Your Privacy in Simple Terms</h3>
+                <ul>
+                    <li>Your nutrition data stays on your device only</li>
+                    <li>We only use Google Sign-In for authentication</li>
+                    <li>No ads, no tracking, no data selling</li>
+                    <li>You can delete everything anytime</li>
+                    <li>App works 100% offline</li>
+                    <li>We don't share your health data with anyone</li>
+                </ul>
+            </div>
+
+            <div class="contact-section">
+                <h3>Contact Us</h3>
+                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:</p>
+                <p>
+                    <strong>Email:</strong> <a href="mailto:your-email@example.com">your-email@example.com</a><br>
+                    <strong>Developer:</strong> [Your Name/Company Name]
+                </p>
+            </div>
+
+            <section style="margin-top: 40px;">
+                <h2>Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time. We will notify you of any changes by:</p>
+                <ul>
+                    <li>Posting the new Privacy Policy on this page</li>
+                    <li>Updating the "Last Updated" date</li>
+                    <li>Notifying you through the app (for material changes)</li>
+                </ul>
+                <p>Your continued use of the app after changes constitutes acceptance of the updated policy.</p>
+            </section>
+
+            <section>
+                <h2>Your Consent</h2>
+                <p>By using Nutrition Calculator, you consent to this Privacy Policy and agree to its terms.</p>
+            </section>
+        </div>
+
+        <div class="footer">
+            <p><strong>Nutrition Calculator</strong></p>
+            <p>Your Privacy, Your Data, Your Control</p>
+            <p style="margin-top: 20px; font-size: 0.9em;">
+                © 2025 Nutrition Calculator. All rights reserved.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
